@@ -2,6 +2,8 @@
 
 **Four pillars. One intelligent component.**
 
+*Small units. Extraordinary capabilities. Coordinated intelligence.*
+
 **An open proposal for contract-driven, executable, verifiable and composable capabilities.**
 
 > **Status: experimental proof of concept (v0.1.x).** TETRAVITE is not a ratified standard, a production SaaS, or a secure sandbox. The repositories below are separate reference projects. Their GitHub URLs must be configured before publishing this page.
@@ -11,6 +13,30 @@
 A **Tetravite** is a portable, versioned **capability package** with a declared operational contract. It can execute ordinary Python code, call an external service, or integrate an AI model. The orchestrator composes these capabilities into workflows; the runtime invokes them; the API exposes a local HTTP interface; and the specification defines the common format.
 
 **A Tetravite is not an AI model.** A model produces predictions or generated content. A Tetravite describes *how a capability is packaged and invoked*: input/output schemas, entrypoint, execution requirements, validation and composition. A Tetravite can use AI, but does not require AI. It is not necessarily an autonomous agent, a prompt, or a workflow engine.
+
+## The Minairó Principle
+
+**Small units. Extraordinary capabilities. Coordinated intelligence.**
+
+TETRAVITE draws part of its narrative inspiration from the **minairons**, tiny, tireless working beings in Catalan and Pyrenean folklore. In the traditional stories, minairons are kept in a small container and, when released, demand a task. Their extraordinary ability to work is inseparable from the need to give them clear direction.
+
+That story offers a useful metaphor for software orchestration: **capability alone is not coordination**. A system also needs to know what work is required, when to invoke a capability, what boundaries apply, and how to use the result.
+
+| Minairó folklore | TETRAVITE analogy |
+| --- | --- |
+| A minairó | A single Tetravite capability package |
+| The container holding minairons | A package artifact and a registry of available capabilities |
+| Releasing a minairó | Invoking a registered capability |
+| Giving it a task | Providing a validated input contract |
+| Organizing their work | The orchestrator's workflow and dependency resolution |
+| The work completed | A validated, structured output |
+| The risk of uncontrolled activity | Why explicit authorization, limits and isolation matter |
+
+**This is a metaphor, not a literal technical equivalence.** A Tetravite is not a magical worker, a person, or necessarily an autonomous AI agent. Unlike the folklore, software safety cannot depend on a well-worded instruction alone: permissions, resource limits and isolation must be implemented and enforced by the execution environment. The current reference runtime does **not** provide a secure sandbox for untrusted packages.
+
+The story explains **why** TETRAVITE exists: to make many small, specialized capabilities useful through coordinated execution. The four **TETRA** pillars below explain **how** each capability is specified.
+
+Cultural reference: [Minairó — Viquipèdia](https://ca.wikipedia.org/wiki/Minair%C3%B3). The folklore inspired this project's narrative; it does not establish a historical or cultural connection to the software itself.
 
 ## Why TETRA?
 
